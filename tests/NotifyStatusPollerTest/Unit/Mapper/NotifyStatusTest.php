@@ -36,7 +36,7 @@ class NotifyStatusTest extends TestCase
             ['pending-virus-check', 'queued'],
             ['accepted', 'posting'],
             ['received', 'posted'],
-            ['cancelled', 'rejected'],
+            ['cancelled', 'cancelled'],
             ['technical-failure', 'rejected'],
             ['permanent-failure', 'rejected'],
             ['temporary-failure', 'rejected'],
