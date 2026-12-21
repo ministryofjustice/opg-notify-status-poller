@@ -81,6 +81,7 @@ paths:
                     - posting
                     - rejected
                     - posted
+                    - cancelled
                   example: posting
       responses:
         '204':

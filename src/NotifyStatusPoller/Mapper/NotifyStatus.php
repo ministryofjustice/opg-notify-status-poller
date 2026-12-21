@@ -12,6 +12,7 @@ class NotifyStatus
     public const SIRIUS_QUEUED = 'queued';
     public const SIRIUS_POSTING = 'posting';
     public const SIRIUS_POSTED = 'posted';
+    public const SIRIUS_CANCELLED = 'cancelled';
 
     public const PENDING_VIRUS_CHECK = 'pending-virus-check';
     public const VIRUS_SCAN_FAILED = 'virus-scan-failed';
@@ -35,7 +36,7 @@ class NotifyStatus
         self::PENDING_VIRUS_CHECK => self::SIRIUS_QUEUED,
         self::ACCEPTED => self::SIRIUS_POSTING,
         self::RECEIVED => self::SIRIUS_POSTED,
-        self::CANCELLED => self::SIRIUS_REJECTED,
+        self::CANCELLED => self::SIRIUS_CANCELLED,
         self::TECHNICAL_FAILURE => self::SIRIUS_REJECTED,
         self::PERMANENT_FAILURE => self::SIRIUS_REJECTED,
         self::TEMPORARY_FAILURE => self::SIRIUS_REJECTED,
